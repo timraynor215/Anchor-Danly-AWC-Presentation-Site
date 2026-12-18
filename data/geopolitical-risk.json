@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-12-18",
+  "refresh_status": "ok",
+  "source_note": "Official U.S. government material-trade notices and active maritime advisories, checked daily.",
+  "caveat": "Headlines identify public risk signals; they are not forecasts, legal advice, or supplier commitments.",
+  "signals": [
+    {
+      "id": "marad-2026-016",
+      "topic": "maritime",
+      "topic_label": "Maritime Route",
+      "title": "2026-016-Haitian Territorial Sea and Surrounding Waters-Attacks on Commercial Vessels",
+      "published_date": null,
+      "source": "U.S. Maritime Advisory System",
+      "source_url": "https://www.maritime.dot.gov/msci/2026-016-haitian-territorial-sea-and-surrounding-waters-attacks-commercial-vessels",
+      "summary": "Active official U.S. maritime advisory relevant to global freight routes.",
+      "source_type": "official"
+    },
+    {
+      "id": "marad-2026-013",
+      "topic": "maritime",
+      "topic_label": "Maritime Route",
+      "title": "2026-013-Red Sea, Bab el Mandeb Strait, Gulf of Aden, Arabian Sea, and Somali Basin-Houthi Attacks on Commercial Vessels",
+      "published_date": null,
+      "source": "U.S. Maritime Advisory System",
+      "source_url": "https://www.maritime.dot.gov/msci/2026-013-red-sea-bab-el-mandeb-strait-gulf-aden-arabian-sea-and-somali-basin-houthi-attacks",
+      "summary": "Active official U.S. maritime advisory relevant to global freight routes.",
+      "source_type": "official"
+    },
+    {
+      "id": "federal-register-2026-25746",
+      "topic": "material_trade",
+      "topic_label": "Trade + Material",
+      "title": "Certain Corrosion-Resistant Steel Products From the Republic of Korea: Preliminary Affirmative Determination of Circumvention of the Antidumping Duty and Countervailing Duty Orders",
+      "published_date": "2026-12-18",
+      "source": "Federal Register \u00b7 International Trade Administration",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/18/2026-25746/certain-corrosion-resistant-steel-products-from-the-republic-of-korea-preliminary-affirmative",
+      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that imports of certain corrosion-resistant steel (CORE) completed in the Kingdom of Thailand (Thailand) using cold-rolled steel (CRS) manufactured in the Republic of\u2026",
+      "source_type": "official"
+    },
+    {
+      "id": "federal-register-2026-25460",
+      "topic": "energy_supply",
+      "topic_label": "Energy + Supply",
+      "title": "National Fuel Gas Supply Corporation; Notice of Application and Establishing Intervention Deadline",
+      "published_date": "2026-12-15",
+      "source": "Federal Register \u00b7 Federal Energy Regulatory Commission",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25460/national-fuel-gas-supply-corporation-notice-of-application-and-establishing-intervention-deadline",
+      "summary": "Take notice that on November 25, 2026, National Fuel Gas Supply Corporation (National Fuel), 6363 Main Street, Williamsville, New York 14221, filed an application under sections 7(b) and 7(c) of the Natural Gas Act (NGA) and Part 157 of\u2026",
+      "source_type": "official"
+    }
+  ],
+  "source_status": [
+    {
+      "source": "U.S. Maritime Advisory System",
+      "status": "ok",
+      "url": "https://www.maritime.dot.gov/msci-advisories"
+    },
+    {
+      "source": "Federal Register",
+      "topic": "material_trade",
+      "status": "ok",
+      "url": "https://www.federalregister.gov/api/v1/documents.json"
+    },
+    {
+      "source": "Federal Register",
+      "topic": "energy_supply",
+      "status": "ok",
+      "url": "https://www.federalregister.gov/api/v1/documents.json"
+    }
+  ]
+}
